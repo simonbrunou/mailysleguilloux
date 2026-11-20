@@ -15,8 +15,15 @@ Cloudflare edge (cache, Fonts, Email Address Obfuscation) -> mailysleguilloux.bz
 
 The `github` remote is a push mirror of Forgejo and plays no part in a deploy. There is no
 Dockerfile and no deploy config in the repo: the container runs the `start` script in
-`package.json` (`npm run start`), which railpack picks up on its own. Production env
-(`RESEND_API_KEY`, `TURNSTILE_SECRET_KEY`) lives in the Coolify app's environment variables.
+`package.json` (`bun run start`), which railpack picks up on its own. `engines.bun` in
+`package.json` makes railpack pick Bun as the package manager, so the image holds Bun alone.
+Without it, railpack falls back to npm and ships Node and its bundled npm too, whose packages
+the nightly image scan flags. With `>=1.3`, railpack 0.40.1 picks the same Bun as without the
+field (1.4.4 on 2026-11-20). Node comes back with no warning when, for example, `package.json`
+gains a dependency or devDependency, a `packageManager` field or a script that contains `node`,
+or the repo gains a `pnpm-lock.yaml` or `yarn.lock`.
+Production env (`RESEND_API_KEY`, `TURNSTILE_SECRET_KEY`) lives in the Coolify app's environment
+variables.
 
 ## How a deploy happens
 
