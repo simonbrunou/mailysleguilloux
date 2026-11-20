@@ -19,8 +19,10 @@ Dockerfile and no deploy config in the repo: the container runs the `start` scri
 `package.json` makes railpack pick Bun as the package manager, so the image holds Bun alone.
 Without it, railpack falls back to npm and ships Node and its bundled npm too, whose packages
 the nightly image scan flags. With `>=1.3`, railpack 0.40.1 picks the same Bun as without the
-field (1.4.4 on 2026-11-20). Production env
-(`RESEND_API_KEY`, `TURNSTILE_SECRET_KEY`) lives in the Coolify app's environment variables.
+field (1.4.4 on 2026-11-20). Node comes back, with no warning, as soon as `package.json` gains
+a dependency or devDependency, a `packageManager` field, or a script that contains `node`.
+Production env (`RESEND_API_KEY`, `TURNSTILE_SECRET_KEY`) lives in the Coolify app's environment
+variables.
 
 ## How a deploy happens
 
