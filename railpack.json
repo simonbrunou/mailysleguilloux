@@ -1,0 +1,6 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "deploy": {
+    "aptPackages": ["apt", "libapt-pkg7.0", "zlib1g", "curl", "wget"]
+  }
+}
