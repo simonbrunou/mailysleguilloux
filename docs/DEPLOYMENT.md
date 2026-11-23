@@ -18,7 +18,8 @@ Dockerfile. The container runs the `start` script in `package.json` (`bun run st
 railpack picks up on its own. `railpack.json` holds one setting, `deploy.aptPackages`: it installs
 Debian's current `apt`, `libapt-pkg7.0` and `zlib1g`, which railpack's runtime image lags behind.
 That list replaces the `curl wget` that Coolify asks for, so it names those two as well. Railpack
-caches this step, so a Debian fix published later lands only on a forced deploy. `engines.bun` in
+caches this step until Coolify's daily cleanup empties the builder, so a later Debian fix lands on
+the next build after that cleanup, or on a forced deploy. `engines.bun` in
 `package.json` makes railpack pick Bun as the package manager, so the image holds Bun alone.
 Without it, railpack falls back to npm and ships Node and its bundled npm too, whose packages
 the nightly image scan flags. With `>=1.3`, railpack 0.40.1 picks the same Bun as without the
