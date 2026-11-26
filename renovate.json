@@ -2,6 +2,11 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
   "platformAutomerge": true,
+  "rebaseWhen": "conflicted",
+  "pin": {
+    "description": "Repeats the top-level rebaseWhen: Renovate's built-in pin config sets behind-base-branch, which would override it for pin updates, so a pin PR would rebase, and rerun CI on the shared runner, on every main move (homelab-stacks#228).",
+    "rebaseWhen": "conflicted"
+  },
   "packageRules": [
     {
       "description": "Auto-merge low-risk updates once CI passes",
