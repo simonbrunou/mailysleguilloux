@@ -18,6 +18,11 @@
       "matchDepTypes": ["devDependencies"],
       "matchUpdateTypes": ["minor"],
       "automerge": true
+    },
+    {
+      "description": "Open no PR for ghcr.io/renovatebot/renovate, the image of .forgejo/workflows/renovate-config.yml: that job must run the Renovate the bot runs. The bot's tag (image: in renovate/renovate-config's .forgejo/workflows/renovate.yml) moves only when someone merges that repo's image PR, which does not automerge. Move this repo's tag to the bot's new one at the same time.",
+      "matchDepNames": ["ghcr.io/renovatebot/renovate"],
+      "enabled": false
     }
   ]
 }
