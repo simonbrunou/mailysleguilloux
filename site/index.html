@@ -54,7 +54,7 @@
     <!-- Favicon -->
     <link rel="icon" type="image/avif" href="/images/favicon.avif">
     <link rel="apple-touch-icon" href="/images/favicon.avif">
-    <meta name="theme-color" content="#D4A5A5">
+    <meta name="theme-color" content="#fcfaf2">
 
     <!-- Preload critical resources -->
     <link rel="preload" href="images/mailys.webp" as="image" type="image/webp">
@@ -62,342 +62,613 @@
     <link rel="dns-prefetch" href="https://fonts.gstatic.com">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Raleway:wght@300;400;500&display=swap" as="style">
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,60,400;0,60,500;1,60,400&amp;display=swap" as="style">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,60,400;0,60,500;1,60,400&amp;display=swap" rel="stylesheet">
 
-    <style>:root{--color-bg:#FFFFFF;--color-bg-alt:#FDF8F8;--color-text:#5C5C5C;--color-accent:#D4A5A5;--color-accent-dark:#C48B8B;--color-accent-light:#F5E6E6;--color-mauve:#E8D5E0;--color-dark:#3D3D3D;--font-display:'Cormorant Garamond',Georgia,serif;--font-body:'Raleway',sans-serif;--section-padding:clamp(4rem, 10vw, 7rem)}.skip-link{position:absolute;top:-100%;left:1rem;z-index:200;padding:.75rem 1.5rem;background:var(--color-dark);color:#fff;font-family:var(--font-body);font-size:.9rem;text-decoration:none;border-radius:0 0 4px 4px}.skip-link:focus{top:0;color:#fff}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::after,::before{animation-duration:0s!important;animation-iteration-count:1!important;transition-duration:0s!important}}body{font-family:var(--font-body);font-weight:300;font-size:1rem;line-height:1.8;color:var(--color-text);background-color:var(--color-bg);overflow-x:hidden}h1,h2,h3{font-family:var(--font-display);font-weight:400;line-height:1.2;color:var(--color-dark)}h1{font-size:clamp(2.8rem, 8vw, 5rem);letter-spacing:-.01em}h2{font-size:clamp(1.8rem, 5vw, 2.8rem);margin-bottom:1.5rem}h3{font-size:1.3rem;color:var(--color-accent-dark);margin-bottom:.75rem}p{margin-bottom:1rem}a{color:var(--color-accent-dark);text-decoration:none;transition:color .3s ease}a:hover{color:var(--color-dark)}:focus-visible{outline:2px solid var(--color-accent-dark);outline-offset:2px}.container{max-width:1200px;margin:0 auto;padding:0 2rem}section{padding:var(--section-padding) 0}nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1rem 2rem;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--color-accent-light)}nav .container{display:flex;justify-content:space-between;align-items:center}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:45px;height:45px;background:linear-gradient(135deg,var(--color-accent) 0,var(--color-mauve) 100%);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.4rem;color:#fff;font-weight:500}.logo-text{font-family:var(--font-display);font-size:1.2rem;font-weight:500;color:var(--color-dark)}.nav-links{display:flex;gap:2rem;list-style:none;align-items:center}.nav-links a{font-size:.85rem;font-weight:400;color:var(--color-text);letter-spacing:.05em;position:relative;padding:.5rem 0}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--color-accent);transition:width .3s ease}.nav-links a:hover{color:var(--color-accent-dark)}.nav-links a:hover::after{width:100%}.nav-social a{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--color-accent-light);transition:all .3s ease}.nav-social a:hover{background:var(--color-accent)}.nav-social a:hover svg{fill:white}.nav-social svg{width:18px;height:18px;fill:var(--color-accent-dark);transition:fill .3s ease}.menu-toggle{display:none;background:0 0;border:none;cursor:pointer;padding:.5rem}.menu-toggle span{display:block;width:24px;height:2px;background:var(--color-dark);margin:5px 0;transition:.3s}.hero{min-height:100vh;display:flex;align-items:center;padding-top:80px;background:linear-gradient(135deg,var(--color-bg) 0,var(--color-accent-light) 50%,var(--color-mauve) 100%);background-size:200% 200%;animation:gradientShift 15s ease infinite}@keyframes gradientShift{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}.hero-image{order:-1}.hero-image-wrapper{position:relative;max-width:380px}.hero-image-wrapper::before{content:'';position:absolute;top:20px;left:20px;width:100%;height:100%;background:var(--color-accent);opacity:.3;z-index:0}.hero-image .photo-placeholder,.hero-image img{position:relative;z-index:1;width:100%;height:auto;display:block}.photo-placeholder{aspect-ratio:7/10;background:linear-gradient(135deg,var(--color-accent) 0,var(--color-mauve) 100%);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1rem;color:#fff;text-align:center;padding:2rem}.hero-content h1{margin-bottom:.5rem;opacity:0;animation:fadeIn 1s ease forwards .3s}.hero-content h1 span{display:block}.hero-location{font-family:var(--font-body);font-size:1rem;font-weight:400;color:var(--color-accent-dark);letter-spacing:.1em;margin-bottom:2rem;opacity:0;animation:fadeIn 1s ease forwards .5s}.hero-description{font-size:1.05rem;max-width:500px;opacity:0;animation:fadeIn 1s ease forwards .7s}.hero-cta{margin-top:2rem;opacity:0;animation:fadeIn 1s ease forwards .9s}@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}.btn{display:inline-block;padding:.9rem 2rem;font-family:var(--font-body);font-size:.85rem;font-weight:400;letter-spacing:.1em;background:var(--color-accent);border:2px solid var(--color-accent);color:#fff;cursor:pointer;transition:all .3s ease}.btn:hover{background:var(--color-accent-dark);border-color:var(--color-accent-dark);color:#fff}.bach-mention{background:var(--color-accent-light);padding:1.5rem 2rem;text-align:center;font-family:var(--font-display);font-size:1.15rem;font-style:italic;color:var(--color-dark)}.bach-mention span{color:var(--color-accent-dark)}.services{background:var(--color-bg)}.section-header{text-align:center;max-width:700px;margin:0 auto 4rem}.services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem}.service-card{background:var(--color-bg-alt);overflow:hidden;transition:all .4s ease;border:1px solid var(--color-accent-light)}.service-card:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(212,165,165,.15)}.service-image{aspect-ratio:4/3;overflow:hidden}.service-image picture{display:block;width:100%;height:100%}.service-image img{width:100%;height:100%;object-fit:cover}.service-content{padding:2rem}.service-content p{font-size:.95rem}.price-tag{display:inline-block;margin-top:1rem;padding:.5rem 1rem;background:var(--color-accent);font-family:var(--font-display);font-size:1.1rem;color:#fff}.price-note{font-size:.85rem;margin-top:.5rem;opacity:.7}.testimonials{background:linear-gradient(135deg,var(--color-accent-light) 0,var(--color-mauve) 100%);text-align:center;overflow:hidden}.testimonials .section-header{margin-bottom:3rem}.testimonials-slider{position:relative;max-width:800px;margin:0 auto}.testimonials-track{display:flex;transition:transform .5s ease}.testimonial-slide{min-width:100%;padding:0 1rem}.testimonial-slide blockquote{font-family:var(--font-display);font-size:clamp(1.2rem, 3vw, 1.5rem);font-style:italic;color:var(--color-dark);line-height:1.7;margin-bottom:1.5rem;max-width:600px;margin-left:auto;margin-right:auto}.testimonial-slide blockquote::before{content:'❝';display:block;font-size:3rem;color:var(--color-accent);line-height:1;margin-bottom:1rem}.testimonial-slide cite{font-family:var(--font-body);font-style:normal;font-size:1rem;color:var(--color-accent-dark);font-weight:500;display:block;margin-bottom:.5rem}.stars{color:#f5c518;font-size:1.2rem;letter-spacing:.15em}.testimonials-nav{display:flex;justify-content:center;gap:.75rem;margin-top:2rem}.testimonials-nav button{width:12px;height:12px;border-radius:50%;border:2px solid var(--color-accent);background:0 0;cursor:pointer;transition:all .3s ease;padding:0}.testimonials-nav button.active,.testimonials-nav button:hover{background:var(--color-accent)}.testimonials-arrows{display:flex;justify-content:center;gap:1rem;margin-top:1.5rem}.testimonials-arrows button{width:44px;height:44px;border-radius:50%;border:1px solid var(--color-accent);background:#fff;cursor:pointer;transition:all .3s ease;display:flex;align-items:center;justify-content:center}.testimonials-arrows button:hover{background:var(--color-accent);color:#fff}.testimonials-arrows button svg{width:20px;height:20px;fill:currentColor}.cabinet{background:var(--color-bg)}.cabinet-intro{text-align:center;max-width:600px;margin:0 auto 3rem}.cabinet-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}.cabinet-gallery picture{display:block;width:100%;aspect-ratio:1;overflow:hidden}.cabinet-gallery img{width:100%;height:100%;object-fit:cover}.faq{background:var(--color-bg-alt)}.faq .section-header{text-align:center;margin-bottom:3rem}.faq-list{max-width:750px;margin:0 auto}.faq-item{border-bottom:1px solid var(--color-accent-light);padding:1.5rem 0}.faq-item:first-child{border-top:1px solid var(--color-accent-light)}.faq-question{font-family:var(--font-display);font-size:1.25rem;font-weight:500;color:var(--color-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;width:100%;background:0 0;border:none;text-align:left;padding:0;line-height:1.4}.faq-question::after{content:'+';font-size:1.5rem;color:var(--color-accent);flex-shrink:0;margin-left:1rem;transition:transform .3s ease}.faq-item.open .faq-question::after{content:'−'}.faq-answer{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}.faq-item.open .faq-answer{max-height:500px;padding-top:1rem}.faq-answer p{color:var(--color-text);line-height:1.8}.contact{background:var(--color-bg)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem}.contact-info h2{margin-bottom:2rem}.contact-item{margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid var(--color-accent-light)}.contact-item:last-of-type{border-bottom:none}.contact-item span{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.15em;color:var(--color-accent-dark);margin-bottom:.5rem}.contact-item a,.contact-item address{font-size:1.1rem;color:var(--color-dark);margin:0;font-style:normal}.contact-item a:hover{color:var(--color-accent-dark)}.contact-social{margin-top:1.5rem}.contact-social a{display:inline-flex;align-items:center;gap:.75rem;color:var(--color-dark);font-size:.95rem}.contact-social a:hover{color:var(--color-accent-dark)}.contact-social svg{width:22px;height:22px;fill:currentColor}.contact-form{background:#fff;padding:2.5rem;border:1px solid var(--color-accent-light)}.form-group{margin-bottom:1.25rem}.form-group label{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--color-text);margin-bottom:.5rem}.form-group input,.form-group textarea{width:100%;padding:.9rem 1rem;background:var(--color-bg-alt);border:1px solid var(--color-accent-light);color:var(--color-dark);font-family:var(--font-body);font-size:1rem;transition:border-color .3s ease}.form-group input:focus,.form-group textarea:focus{border-color:var(--color-accent);outline:2px solid var(--color-accent-dark);outline-offset:-1px}.form-group textarea{min-height:120px;resize:vertical}.btn-submit{width:100%;padding:1rem 2rem;background:var(--color-accent);color:#fff;border:none;font-family:var(--font-body);font-size:.9rem;letter-spacing:.1em;cursor:pointer;transition:background .3s ease}.btn-submit:hover{background:var(--color-accent-dark)}.btn-submit:disabled{opacity:.65;cursor:not-allowed}.form-feedback{margin-top:1rem;padding:.9rem 1rem;font-size:.9rem;display:none}.form-feedback.success{background:#f0faf4;border:1px solid #86efac;color:#166534}.form-feedback.error{background:#fff5f5;border:1px solid #fca5a5;color:#991b1b}footer{background:var(--color-dark);color:#fff;padding:2rem 0;text-align:center}footer p{font-size:.85rem;opacity:.7;margin:.25rem 0}footer a{color:var(--color-accent)}@media (max-width:968px){.hero-grid{grid-template-columns:1fr;text-align:center}.hero-image{order:-1}.hero-image-wrapper{max-width:280px;margin:0 auto}.hero-description{margin:0 auto}.services-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.cabinet-gallery{grid-template-columns:repeat(2,1fr)}}@media (max-width:768px){.nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:2rem;gap:1.5rem;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.1)}.nav-links.active{display:flex}.menu-toggle{display:block}.logo-text{display:none}.cabinet-gallery{grid-template-columns:1fr}}</style>
+    <style>
+        :root {
+            --ink: #163f39;
+            --paper: #fcfaf2;
+            --sage: #e4ecdf;
+            --line: #17433938;
+            --display: Newsreader, Georgia, serif;
+        }
+        * { box-sizing: border-box }
+        body, h1, h2, h3, p, blockquote, figure { margin: 0 }
+        body {
+            font: 400 1rem/1.6 "DM Sans", sans-serif;
+            color: var(--ink);
+            background: var(--paper);
+        }
+        button, input, textarea { font: inherit; color: inherit }
+        button { border: none; background: none; cursor: pointer; padding: 0 }
+        a { color: inherit; text-decoration: none }
+        a:hover { text-decoration: underline; text-underline-offset: .3em }
+        :focus-visible { outline: 3px solid currentColor; outline-offset: 4px }
+        .skip-link {
+            position: absolute;
+            left: 1rem;
+            top: -10rem;
+            z-index: 3;
+            padding: .8rem 1rem;
+            color: white;
+            background: var(--ink);
+        }
+        .skip-link:focus { top: 1rem }
+        picture, img, svg { display: block }
+        img { width: 100%; height: auto; object-fit: cover }
+        svg { flex: none }
+        .icon {
+            width: 1.25rem;
+            height: 1.25rem;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.7;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        h1, h2, h3, blockquote, .brand {
+            font: 400 1em/1.06 var(--display);
+            letter-spacing: -.04em;
+        }
+        h2 { text-wrap: balance; font-size: clamp(2.375rem, 4.4vw, 4.375rem); margin-bottom: 1.625rem }
+        h3 { font-size: clamp(1.8125rem, 2.7vw, 2.875rem); margin-bottom: 1rem }
+        p { max-width: 49ch; text-wrap: pretty }
+        p + p { margin-top: .875rem }
+        .lead { font-size: clamp(1.0625rem, 1.35vw, 1.3125rem) }
+        .wrap { width: min(86%, 1230px); margin-inline: auto }
+        .band { padding-block: clamp(3.75rem, 7vw, 7rem) }
+        .wash { background: var(--sage) }
+        .split {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 9%;
+            align-items: center;
+        }
+        .bar, .brand, nav, .btn, .text-link, .actions, .place, .controls, .circle, .phone {
+            display: flex;
+            align-items: center;
+        }
+        .text-link, .btn, .phone {
+            width: fit-content;
+            gap: .7rem;
+            font-size: .9375rem;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+        .btn, .phone {
+            justify-content: center;
+            border-radius: 4rem;
+            padding: 1.0625rem 1.625rem;
+            background: var(--ink);
+            color: var(--paper);
+        }
+        .btn:hover { background: #255a51; text-decoration: none }
+        .btn:focus-visible { outline-color: var(--ink) }
+        .actions { gap: 1.625rem; flex-wrap: wrap; margin-top: 2rem }
 
+        /* Navigation */
+        .bar {
+            position: relative;
+            z-index: 2;
+            width: min(90%, 1370px);
+            margin: auto;
+            min-height: 105px;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+        .brand {
+            font-size: clamp(1.5rem, 2.1vw, 2.25rem);
+            gap: .75rem;
+            letter-spacing: -.035em;
+            font-weight: 500;
+        }
+        .brand span { padding-top: .18em }
+        .logo { width: 52px }
+        nav { gap: clamp(1rem, 2.45vw, 3rem); font-size: .9375rem; font-weight: 500 }
+        .phone { padding: .8125rem 1.3125rem; color: inherit; background: none; border: 1px solid }
+        .phone .icon { width: 1.0625rem }
+        .menu { display: none }
+
+        /* Portrait and coastline */
+        .intro { position: relative; isolation: isolate; overflow: clip }
+        .coast {
+            display: grid;
+            grid-template-columns: 52% 42%;
+            gap: 4%;
+            align-items: center;
+            padding-block: clamp(35px, 4vw, 74px) clamp(114px, 10vw, 170px);
+        }
+        .place { gap: .5rem; font-size: .9375rem; font-weight: 500 }
+        .place .icon { width: 1.125rem }
+        h1 {
+            font-size: clamp(3.75rem, 7.4vw, 6.875rem);
+            line-height: .98;
+            margin: 1.8125rem 0 1.3125rem;
+            letter-spacing: -.05em;
+        }
+        .coast .lead { max-width: min(40ch, 94%) }
+        .portrait { aspect-ratio: .86; position: relative; isolation: isolate; width: 95%; margin-left: auto }
+        .portrait img, .portrait::before { border-radius: 50% 50% 46% 46% / 43% 43% 56% 56% }
+        .portrait img { position: absolute; inset: 0; height: 100%; object-position: center 34% }
+        .portrait::before {
+            content: "";
+            position: absolute;
+            inset: -1% -2% 2% 1%;
+            z-index: -1;
+            border: 1.4px solid #ca923a;
+            transform: rotate(9deg);
+        }
+        .sun { position: absolute; width: 30%; top: -2%; right: -6% }
+        .flowers { position: absolute; width: 48%; bottom: -1%; left: -17%; overflow: visible }
+        .shore { position: absolute; bottom: -1px; width: 100%; height: clamp(115px, 13vw, 230px); z-index: -1 }
+
+        /* Sessions and practice */
+        #prestations h2 { text-align: center; margin-bottom: 2.625rem }
+        .sessions { gap: 6%; align-items: start }
+        .sessions img {
+            height: clamp(280px, 31vw, 500px);
+            border-radius: 48% 48% 6px 6px / 32% 32% 6px 6px;
+            margin-bottom: 2rem;
+        }
+        .sessions article:first-child img { object-position: 50% 34% }
+        .price-tag { display: block; font-weight: 600; margin-top: 1.375rem }
+        small { font-size: .875rem; display: block }
+        .about img { aspect-ratio: 1.08; object-position: 50% 38%; border-radius: 50% 50% 4px 4px / 44% 44% 4px 4px }
+        .gallery { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: .75rem; margin-top: 2rem }
+        .gallery img { height: clamp(220px, 24vw, 400px); border-radius: 4px }
+
+        /* Reviews and questions */
+        .reviews { background: var(--ink); color: var(--paper); text-align: center }
+        .reviews blockquote {
+            font-size: clamp(1.8125rem, 3vw, 3.0625rem);
+            line-height: 1.16;
+            max-width: 35ch;
+            margin: 1.5625rem auto;
+            letter-spacing: -.025em;
+        }
+        .reviews [aria-live] { display: grid; gap: 3rem }
+        .carousel .testimonial-slide { grid-area: 1 / 1; align-self: center }
+        .carousel .testimonial-slide[hidden] { display: block; visibility: hidden }
+        .stars { color: #efb951; letter-spacing: .3em }
+        .controls { gap: 1.125rem; justify-content: center; margin-top: 1.5625rem }
+        .circle { width: 46px; height: 46px; border-radius: 50%; border: 1px solid; justify-content: center }
+        .circle:hover { background: var(--paper); color: var(--ink) }
+        .faq { align-items: start; grid-template-columns: 35% minmax(0, 1fr) }
+        summary {
+            cursor: pointer;
+            list-style: none;
+            padding-block: 1.3125rem;
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            align-items: center;
+            font-size: 1.125rem;
+            font-weight: 500;
+        }
+        summary::-webkit-details-marker { display: none }
+        summary::after { content: "+"; font: 1.6875rem/1 sans-serif }
+        details[open] summary::after { content: "−" }
+        details { border-bottom: 1px solid var(--line) }
+        details p { padding: 0 .75rem 1.5rem 0 }
+
+        /* Contact */
+        .contacts { display: grid; gap: .75rem; margin-top: 1.375rem; overflow-wrap: anywhere }
+        .contacts a { display: flex; align-items: center; gap: .625rem; width: fit-content }
+        address { font-style: normal }
+        form { display: grid; gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)) }
+        form label { font-size: .875rem }
+        input, textarea {
+            width: 100%;
+            display: block;
+            background: transparent;
+            border: 1px solid #658176;
+            margin-top: .3125rem;
+            padding: .625rem;
+            font-size: 1rem;
+            border-radius: 6px;
+            resize: vertical;
+        }
+        form > :not(.short) { grid-column: 1/-1 }
+        form .btn:disabled { opacity: .7; cursor: wait }
+        #form-feedback { font-weight: 600 }
+        #form-feedback.error { color: #912624 }
+        footer { padding-block: 1.625rem; font-size: .875rem; border-top: 1px solid var(--line) }
+        footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem }
+        [hidden] { display: none }
+
+        @media (max-width: 66rem) {
+            .bar { width: 92% }
+            .brand { gap: .5rem }
+            .logo { width: 42px }
+            nav { gap: 1rem; font-size: .875rem }
+            .phone { padding: .75rem; font-size: .875rem }
+            .coast { width: 90% }
+            .coast .actions { gap: 1.125rem }
+            .coast .btn { padding: .9375rem 1.1875rem }
+            .coast .text-link, .coast .btn { font-size: .875rem }
+            .flowers { left: -13% }
+        }
+        @media (max-width: 59rem) {
+            .bar { min-height: 81px; gap: .75rem }
+            .menu { order: 1; display: grid; place-items: center; width: 44px; height: 44px }
+            .menu svg { width: 27px; height: 27px }
+            .phone { margin-left: auto }
+            nav {
+                display: none;
+                position: absolute;
+                inset: 100% 0 auto;
+                background: var(--paper);
+                padding: 1.375rem;
+                box-shadow: 0 16px 30px #2222;
+            }
+            .menu[aria-expanded=true] + nav { display: grid; gap: 0 }
+            nav a { padding: .625rem }
+            .coast { grid-template-columns: 52% 40% }
+            h1 { font-size: 7.6vw }
+            .coast .actions { flex-direction: column; align-items: start }
+            .split { gap: 6% }
+        }
+        @media (max-width: 48rem) {
+            #contact .split { grid-template-columns: minmax(0, 1fr); gap: 2rem }
+        }
+        @media (max-width: 44rem) {
+            .wrap { width: 89% }
+            .brand { font-size: clamp(1.25rem, 6vw, 1.4375rem) }
+            .logo { width: clamp(30px, 9vw, 36px) }
+            .bar { min-height: 74px; width: 90%; gap: .1875rem }
+            .phone { border: 0; padding: .625rem; min-height: 44px }
+            .phone span { display: none }
+            .phone .icon { width: 21px }
+            .coast { display: flex; flex-direction: column; padding: 35px 0 68px; gap: 38px; text-align: center }
+            .place, .coast .actions { justify-content: center; align-items: center }
+            .coast .actions { margin-top: 1.375rem }
+            .coast .text-link { display: none }
+            h1 { font-size: clamp(2.6rem, 12.4vw, 4.625rem); margin: 1.375rem 0 .75rem }
+            .coast .lead { margin: auto; font-size: 1rem; max-width: 38ch }
+            .portrait { width: min(76%, 355px); margin: auto; aspect-ratio: .96 }
+            .flowers { left: -16% }
+            .shore { height: 85px; width: 140%; left: -10% }
+            .split { grid-template-columns: minmax(0, 1fr); gap: 2.125rem }
+            .sessions { gap: 3.4375rem }
+            .gallery { grid-template-columns: 1fr 1fr; gap: .5rem }
+            .gallery img { height: auto; aspect-ratio: 1 }
+            .faq { gap: 0 }
+            summary { font-size: 1rem }
+            .btn, .text-link { font-size: .875rem }
+            .contacts { font-size: .9375rem }
+            #contact .wrap { min-width: min(300px, 100%) }
+        }
+        @media (max-width: 21rem) {
+            .brand { font-size: 1.1875rem }
+        }
+    </style>
+    <noscript>
+        <style>
+            @media (max-width: 59rem) {
+                .bar { flex-wrap: wrap }
+                .menu { display: none }
+                nav { display: flex; position: static; order: 1; flex-wrap: wrap; gap: 0; padding: 0; box-shadow: none }
+            }
+        </style>
+    </noscript>
 </head>
 <body>
-
 <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+<svg width="0" height="0" aria-hidden="true">
+    <defs>
+        <g id="icon-pin"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></g>
+        <g id="icon-phone"><path d="M8 3H4a2 2 0 0 0-2 2c1 10 7 16 17 17a2 2 0 0 0 2-2v-4l-5-2-2 2a15 15 0 0 1-6-6l2-2Z"/></g>
+        <g id="icon-mail"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></g>
+        <g id="icon-date"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4m8-4v4M8 14h.1m3.9 0h.1m3.9 0h.1M8 17h.1m3.9 0h.1"/></g>
+        <g id="icon-right"><path d="M4 12h16m-7-7 7 7-7 7"/></g>
+        <g id="icon-left"><path d="M20 12H4m7-7-7 7 7 7"/></g>
+        <g id="icon-down"><path d="M12 3v18m-7-7 7 7 7-7"/></g>
+        <g id="icon-menu"><path d="M2 8h20M2 16h20"/></g>
+        <g id="icon-close"><path d="m5 5 14 14M19 5 5 19"/></g>
+    </defs>
+</svg>
 
-<!-- Navigation -->
-<nav aria-label="Navigation principale">
-    <div class="container">
-        <a href="/" class="logo" aria-label="Accueil">
-            <div class="logo-icon" aria-hidden="true">M</div>
-            <span class="logo-text">Maïlys Le Guilloux</span>
-        </a>
-        <ul class="nav-links">
-            <li><a href="#prestations">Prestations</a></li>
-            <li><a href="#avis">Avis</a></li>
-            <li><a href="#cabinet">Mon cabinet</a></li>
-            <li><a href="#faq">FAQ</a></li>
-            <li><a href="#contact">Contactez-moi</a></li>
-            <li class="nav-social">
-                <a href="https://www.instagram.com/mailys_le_guilloux/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                </a>
-            </li>
-        </ul>
-        <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-    </div>
-</nav>
+<header class="bar" id="accueil">
+    <a class="brand" href="#accueil">
+        <svg class="logo" aria-hidden="true" viewBox="0 0 100 86" fill="none" stroke-width="3.3" stroke-linecap="round">
+          <g stroke="#d6932b">
+                <path transform="rotate(-78.00 50 50)" d="M50 20l-1 -16"/>
+                <path transform="rotate(-62.40 50 50)" d="M50 20l0 -10"/>
+                <path transform="rotate(-46.80 50 50)" d="M50 20l1 -16"/>
+                <path transform="rotate(-31.20 50 50)" d="M50 20l-1 -10"/>
+                <path transform="rotate(-15.60 50 50)" d="M50 20l0 -16"/>
+                <path transform="rotate(0.00 50 50)" d="M50 20l1 -10"/>
+                <path transform="rotate(15.60 50 50)" d="M50 20l-1 -16"/>
+                <path transform="rotate(31.20 50 50)" d="M50 20l0 -10"/>
+                <path transform="rotate(46.80 50 50)" d="M50 20l1 -16"/>
+                <path transform="rotate(62.40 50 50)" d="M50 20l-1 -10"/>
+                <path transform="rotate(78.00 50 50)" d="M50 20l0 -16"/>
+            <path d="M28 52a22 22 0 1 1 44-1"/></g>
+          <path stroke="currentColor" d="M3 50C26 35 57 74 97 46M8 61C36 44 59 83 92 59M21 71C42 61 53 89 78 73"/>
+        </svg>
+        <span>Maïlys Le Guilloux</span>
+    </a>
+    <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-menu"/></svg>
+    </button>
+    <nav id="navigation" aria-label="Navigation principale">
+        <a href="#prestations">Les séances</a>
+        <a href="#apropos">À propos</a>
+        <a href="#cabinet">Le cabinet</a>
+        <a href="#avis">Avis</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <a class="phone" aria-label="Appeler le 06 50 91 26 04" href="tel:+33650912604">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-phone"/></svg>
+        <span>06 50 91 26 04</span>
+    </a>
+</header>
 
 <main id="main-content">
-    <!-- Hero -->
-    <header class="hero">
-        <div class="container">
-            <div class="hero-grid">
-                <div class="hero-content">
-                    <h1>
-                        <span>Maïlys</span>
-                        <span>Le Guilloux</span>
-                    </h1>
-                    <p class="hero-location">Guérisseuse · Kinésiologue sur Vannes et alentours</p>
-                    <p class="hero-description">
-                        Formée par le kinésiologue Christophe Le Guilloux, je pratique depuis 2021 
-                        ce qu'on appelle « La Santé par le Toucher ».
-                    </p>
-                    <p class="hero-description">
-                        La kinésiologie est une technique de rééquilibrage psycho-corporelle qui 
-                        permet de repérer les blocages internes et de les libérer. J'utilise aussi 
-                        l'EFT (Technique de Libération Émotionnelle) pour réguler ses émotions et 
-                        mieux gérer son stress.
-                    </p>
-                    <p class="hero-description">
-                        En tant que guérisseuse, je vous propose des séances de bien-être dans mon 
-                        cabinet au 18 rue de Plaisance à Saint-Avé ou bien à domicile, chez vous, 
-                        autour de Vannes pour tout le monde y compris les animaux !
-                    </p>
-                    <div class="hero-cta">
-                        <a href="#contact" class="btn">Prendre rendez-vous</a>
-                    </div>
+    <section class="intro" aria-labelledby="titre">
+        <div class="wrap coast">
+            <div>
+                <p class="place"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-pin"/></svg>Saint-Avé, près de Vannes</p>
+                <h1 id="titre">Kinésiologue<br><i>&amp;</i> guérisseuse</h1>
+                <p class="lead">Je vous accompagne, vous, vos enfants et vos animaux, à mon cabinet de Saint-Avé ou à domicile autour de Vannes.</p>
+                <div class="actions">
+                    <a class="btn" href="#contact"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-date"/></svg>Prendre rendez-vous</a>
+                    <a href="#prestations" class="text-link">Découvrir les séances <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-down"/></svg></a>
                 </div>
-                <div class="hero-image">
-                    <div class="hero-image-wrapper">
-                        <picture>
-                            <source srcset="images/mailys.webp 760w" type="image/webp" sizes="380px">
-                            <img src="images/mailys.jpg" srcset="images/mailys.jpg 760w" sizes="380px" alt="Maïlys Le Guilloux, guérisseuse et kinésiologue à Vannes" width="760" height="1013" fetchpriority="high" onerror="this.style.display='none'">
-                        </picture>
-                    </div>
-                </div>
+            </div>
+            <div class="portrait">
+                <picture>
+                    <source srcset="images/mailys.webp" type="image/webp">
+                    <img src="images/mailys.jpg" alt="Maïlys Le Guilloux, guérisseuse et kinésiologue à Vannes" width="760" height="1013" fetchpriority="high">
+                </picture>
+                <svg class="sun" viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#e5a436" stroke-width="1.55" stroke-linecap="round">
+                    <path transform="rotate(0.00 50 50)" d="M50 18l-1 -16"/>
+                    <path transform="rotate(13.33 50 50)" d="M50 18l0 -10"/>
+                    <path transform="rotate(26.67 50 50)" d="M50 18l1 -16"/>
+                    <path transform="rotate(40.00 50 50)" d="M50 18l-1 -10"/>
+                    <path transform="rotate(53.33 50 50)" d="M50 18l0 -16"/>
+                    <path transform="rotate(66.67 50 50)" d="M50 18l1 -10"/>
+                    <path transform="rotate(80.00 50 50)" d="M50 18l-1 -16"/>
+                    <path transform="rotate(93.33 50 50)" d="M50 18l0 -10"/>
+                    <path transform="rotate(106.67 50 50)" d="M50 18l1 -16"/>
+                    <path transform="rotate(120.00 50 50)" d="M50 18l-1 -10"/>
+                    <path transform="rotate(133.33 50 50)" d="M50 18l0 -16"/>
+                    <path transform="rotate(146.67 50 50)" d="M50 18l1 -10"/>
+                    <path transform="rotate(160.00 50 50)" d="M50 18l-1 -16"/>
+                    <path transform="rotate(173.33 50 50)" d="M50 18l0 -10"/>
+                    <path transform="rotate(186.67 50 50)" d="M50 18l1 -16"/>
+                    <path transform="rotate(200.00 50 50)" d="M50 18l-1 -10"/>
+                    <path transform="rotate(213.33 50 50)" d="M50 18l0 -16"/>
+                    <path transform="rotate(226.67 50 50)" d="M50 18l1 -10"/>
+                    <path transform="rotate(240.00 50 50)" d="M50 18l-1 -16"/>
+                    <path transform="rotate(253.33 50 50)" d="M50 18l0 -10"/>
+                    <path transform="rotate(266.67 50 50)" d="M50 18l1 -16"/>
+                    <path transform="rotate(280.00 50 50)" d="M50 18l-1 -10"/>
+                    <path transform="rotate(293.33 50 50)" d="M50 18l0 -16"/>
+                    <path transform="rotate(306.67 50 50)" d="M50 18l1 -10"/>
+                    <path transform="rotate(320.00 50 50)" d="M50 18l-1 -16"/>
+                    <path transform="rotate(333.33 50 50)" d="M50 18l0 -10"/>
+                    <path transform="rotate(346.67 50 50)" d="M50 18l1 -16"/>
+                    <path fill="#efb849" stroke="none" d="M48 23C82 21 86 74 52 77C18 79 13 27 48 23"/>
+                </svg>
+                <svg class="flowers" aria-hidden="true" viewBox="0 0 210 265">
+                  <g stroke="#355f4b" stroke-width="2.5" stroke-linecap="round" fill="none">
+                    <path d="M197 251Q42 212 44 34M178 244Q112 201 107 69M174 244Q61 171 19 158M163 238Q120 196 150 142M100 191Q56 130 21 85M164 238Q79 215 26 215"/>
+                  </g>
+                  <g fill="#4a7659">
+                    <path d="M51 102Q12 65 21 50Q47 67 51 102M51 106Q80 82 75 54Q48 73 51 106M66 142Q57 114 87 90Q86 122 66 142M124 181Q91 168 86 124Q116 142 124 181M118 152Q146 130 136 89Q118 107 118 152M138 203Q148 172 179 168Q173 192 138 203M80 193Q34 203 4 177Q48 172 80 193M111 229Q74 228 49 252Q83 257 111 229M158 239Q130 239 99 264Q131 269 158 239"/>
+                  </g>
+                  <g fill="#86a276">
+                    <path d="M43 114Q9 109 1 88Q31 93 43 114M83 171Q77 139 32 132Q54 163 83 171M149 226Q177 198 201 205Q178 229 149 226M103 101Q110 56 85 43Q83 76 103 101"/>
+                  </g>
+                  <defs>
+                    <path id="petal" d="M-3 -5Q-10 -26 -4 -30Q4 -35 5 -25Q6 -16 2 -5Z"/>
+                    <g id="daisy" fill="#fffcf2" stroke="#928957" stroke-width=".7">
+                      <use href="#petal" transform="rotate(0)"/>
+                      <use href="#petal" transform="rotate(24)"/>
+                      <use href="#petal" transform="rotate(48)"/>
+                      <use href="#petal" transform="rotate(72)"/>
+                      <use href="#petal" transform="rotate(96)"/>
+                      <use href="#petal" transform="rotate(120)"/>
+                      <use href="#petal" transform="rotate(144)"/>
+                      <use href="#petal" transform="rotate(168)"/>
+                      <use href="#petal" transform="rotate(192)"/>
+                      <use href="#petal" transform="rotate(216)"/>
+                      <use href="#petal" transform="rotate(240)"/>
+                      <use href="#petal" transform="rotate(264)"/>
+                      <use href="#petal" transform="rotate(288)"/>
+                      <use href="#petal" transform="rotate(312)"/>
+                      <use href="#petal" transform="rotate(336)"/>
+                      <circle r="10" fill="#efb43f"/>
+                      <path d="M-6 2l2 2m4-8h2m1 8 2-1M-3-3v2" stroke="#ac6f1b" stroke-width="2"/>
+                    </g>
+                  </defs>
+                  <use href="#daisy" transform="translate(43 32) rotate(-24) scale(1.05 .89)"/>
+                  <use href="#daisy" transform="translate(108 60) rotate(18) scale(.78 .66)"/>
+                  <use href="#daisy" transform="translate(24 159) rotate(22) scale(.65 .55)"/>
+                  <use href="#daisy" transform="translate(146 142) rotate(-31) scale(.97 .82)"/>
+                  <use href="#daisy" transform="translate(25 216) rotate(-6) scale(.52 .44)"/>
+                </svg>
             </div>
         </div>
-    </header>
-
-    <!-- Fleurs de Bach -->
-    <section class="bach-mention" aria-label="Fleurs de Bach">
-        <p><span aria-hidden="true">✿</span> Bluffée par leur efficacité, je travaille avec les célèbres <strong>fleurs du Dr Bach</strong> ! <span aria-hidden="true">✿</span></p>
+        <svg class="shore" aria-hidden="true" viewBox="0 0 1440 190" preserveAspectRatio="none">
+          <path fill="#f3edda" d="M0 65Q130 62 258 115T624 151L1440 94V190H0Z"/>
+          <path fill="#cedfd4" d="M0 106Q210 77 487 132T931 107Q1200 17 1440 61V190H0Z"/>
+          <path fill="#b5cec3" d="M0 76Q50 73 105 93T216 123Q176 131 0 131M1440 22Q1370 27 1321 50T1196 86Q1321 96 1440 98"/>
+          <path fill="#e4ecdf" d="M0 145C275 89 460 197 767 137S1198 73 1440 113V190H0Z"/>
+          <g fill="none" stroke="#fcfaf2" stroke-width="1.8" stroke-linecap="round">
+          <path d="M2 138q217-32 405 7t422-30 612-15M230 116h65m14 3h54m-168 8h51m122 5h60m701-40h64m24-15h70m-32 6h35"/>
+          <path d="M286 113l20-35v35zm26-28 11 28h-11Z" fill="#fcfaf2"/></g>
+          <path fill="#65897e" d="M280 117h48l-8 5h-32zM308 74h1v44h-1z"/>
+          <path d="M165 43q12 0 18 9 6-14 20-17M211 62q8-1 13 5 3-10 13-12M1278 15q10-2 16 5 5-10 15-12" fill="none" stroke="#65897e" stroke-width="2" stroke-linecap="round"/>
+        </svg>
     </section>
 
-    <!-- Prestations -->
-    <section class="services" id="prestations" aria-labelledby="prestations-title">
-        <div class="container">
-            <div class="section-header">
-                <h2 id="prestations-title">Prestations</h2>
-            </div>
-            
-            <div class="services-grid">
-                <article class="service-card">
-                    <div class="service-image">
-                        <picture>
-                            <source srcset="images/prestation-humains.webp" type="image/webp">
-                            <img src="images/prestation-humains.jpg" alt="Séance de kinésiologie et rééquilibrage par apposition des mains à Saint-Avé" width="600" height="800" loading="lazy" onerror="this.style.display='none'">
-                        </picture>
-                    </div>
-                    <div class="service-content">
-                        <h3>Séances de kinésiologie pour les humains</h3>
-                        <p>
-                            L'objectif est de travailler sur le rééquilibrage du corps grâce aux 
-                            appositions des mains et aux tests musculaires, afin d'éliminer toutes 
-                            les tensions (pour les grands mais aussi pour les plus petits, enfants 
-                            et bébés).
-                        </p>
-                        <p>Une séance dure environ une heure.</p>
-                        <span class="price-tag">50 € la séance</span>
-                        <p class="price-note">(ou plus si déplacement)</p>
-                    </div>
+    <section class="wash band" id="prestations" aria-labelledby="prestations-title">
+        <div class="wrap">
+            <h2 id="prestations-title">Les séances</h2>
+            <div class="split sessions">
+                <article>
+                    <picture>
+                        <source srcset="images/prestation-humains.webp" type="image/webp">
+                        <img src="images/prestation-humains.jpg" alt="Séance de kinésiologie et rééquilibrage par apposition des mains à Saint-Avé" width="600" height="800" loading="lazy">
+                    </picture>
+                    <h3>Kinésiologie</h3>
+                    <p>Je reçois les adultes, les enfants et les bébés. Pendant la séance, j’utilise des tests musculaires et des appositions des mains. Prévoyez environ une heure.</p>
+                    <span class="price-tag">50 € la séance</span>
+                    <small>Un supplément peut s’appliquer à domicile.</small>
+                    <div class="actions"><a class="btn" href="#contact"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-date"/></svg>Prendre rendez-vous</a></div>
                 </article>
-                
-                <article class="service-card">
-                    <div class="service-image">
-                        <picture>
-                            <source srcset="images/prestation-animaux.webp" type="image/webp">
-                            <img src="images/prestation-animaux.jpg" alt="Communication animale et soins pour chiens, chats et chevaux près de Vannes" width="703" height="800" loading="lazy" onerror="this.style.display='none'">
-                        </picture>
-                    </div>
-                    <div class="service-content">
-                        <h3>Communication animale et soins pour les animaux</h3>
-                        <p>
-                            Les séances sont pour tout le monde ! Grâce à la communication animale, 
-                            nos compagnons à quatre pattes (chiens, chats, chevaux, etc.) ont aussi 
-                            le droit à leur séance de bien-être !
-                        </p>
-                        <span class="price-tag">50 € la séance</span>
-                        <p class="price-note">(tarification selon déplacement)</p>
-                    </div>
+                <article>
+                    <picture>
+                        <source srcset="images/prestation-animaux.webp" type="image/webp">
+                        <img src="images/prestation-animaux.jpg" alt="Communication animale et soins pour chiens, chats et chevaux près de Vannes" width="703" height="800" loading="lazy">
+                    </picture>
+                    <h3>Communication animale</h3>
+                    <p>Vous souhaitez une séance pour votre chien, votre chat ou votre cheval ? Parlez-moi de votre compagnon et de ce qui vous amène. Je me déplace autour de Vannes.</p>
+                    <span class="price-tag">50 € la séance</span>
+                    <small>Un supplément peut s’appliquer à domicile.</small>
+                    <div class="actions"><a class="btn" href="#contact"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-date"/></svg>Prendre rendez-vous</a></div>
                 </article>
             </div>
         </div>
     </section>
 
-    <!-- Témoignages -->
-    <section class="testimonials" id="avis" aria-labelledby="avis-title">
-        <div class="container">
-            <div class="section-header">
-                <h2 id="avis-title">Avis clients</h2>
+    <section class="band wrap split about" id="apropos" aria-labelledby="apropos-title">
+        <div>
+            <h2 id="apropos-title">Je suis Maïlys.</h2>
+            <p class="lead">Kinésiologue et guérisseuse, je vous accueille à Saint-Avé et je me déplace chez vous autour de Vannes.</p>
+            <p>Formée par le kinésiologue Christophe Le Guilloux, je pratique la Santé par le Toucher depuis 2021. Je travaille aussi avec les fleurs du Dr Bach.</p>
+            <p>J’utilise l’EFT, une technique de libération émotionnelle, pour vous aider à réguler vos émotions et à mieux gérer votre stress.</p>
+            <div class="actions"><a class="text-link" href="#contact">Me poser une question <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-right"/></svg></a></div>
+        </div>
+        <picture>
+            <source srcset="images/cabinet-2.webp" type="image/webp">
+            <img src="images/cabinet-2.jpg" alt="La table et les chaises du cabinet de Saint-Avé" width="600" height="800" loading="lazy">
+        </picture>
+    </section>
+
+    <section class="band reviews" id="avis" aria-label="Avis clients" aria-roledescription="carrousel">
+        <div class="wrap">
+            <div aria-live="polite">
+                <figure class="testimonial-slide" aria-label="Témoignage 1 sur 3">
+                    <div class="stars" role="img" aria-label="5 étoiles sur 5">★★★★★</div>
+                    <blockquote>Je recommande les yeux fermés Maïlys !</blockquote>
+                    <figcaption><cite>Eldora</cite></figcaption>
+                </figure>
+                <figure class="testimonial-slide" aria-label="Témoignage 2 sur 3">
+                    <div class="stars" role="img" aria-label="5 étoiles sur 5">★★★★★</div>
+                    <blockquote>Après ma troisième séance avec Maïlys, je repars une fois de plus apaisée et prête à continuer mon cheminement. Son écoute et sa méthode ont toujours su adresser ce dont j'avais besoin, tout en douceur. Je recommande sans hésitation !</blockquote>
+                    <figcaption><cite>Maïté</cite></figcaption>
+                </figure>
+                <figure class="testimonial-slide" aria-label="Témoignage 3 sur 3">
+                    <div class="stars" role="img" aria-label="5 étoiles sur 5">★★★★★</div>
+                    <blockquote>Nous sommes ravis d'avoir fait la connaissance de Maïlys. Une très belle personne et très professionnelle qui mérite d'être connue. 🙏🌸</blockquote>
+                    <figcaption><cite>Florence</cite></figcaption>
+                </figure>
             </div>
-            
-            <div class="testimonials-slider" role="region" aria-roledescription="carrousel" aria-label="Témoignages clients">
-                <div class="testimonials-track" id="testimonials-track" aria-live="off">
-
-                    <!-- Témoignage 1 - Eldora -->
-                    <div class="testimonial-slide" role="group" aria-roledescription="diapositive" aria-label="Témoignage 1 sur 3">
-                        <blockquote>
-                            Je recommande les yeux fermés Maïlys !
-                        </blockquote>
-                        <cite>— Eldora</cite>
-                        <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
-                    </div>
-
-                    <!-- Témoignage 2 - Maïté -->
-                    <div class="testimonial-slide" role="group" aria-roledescription="diapositive" aria-label="Témoignage 2 sur 3">
-                        <blockquote>
-                            Après ma troisième séance avec Maïlys, je repars une fois de plus apaisée
-                            et prête à continuer mon cheminement. Son écoute et sa méthode ont toujours
-                            su adresser ce dont j'avais besoin, tout en douceur. Je recommande sans hésitation !
-                        </blockquote>
-                        <cite>— Maïté</cite>
-                        <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
-                    </div>
-
-                    <!-- Témoignage 3 - Florence -->
-                    <div class="testimonial-slide" role="group" aria-roledescription="diapositive" aria-label="Témoignage 3 sur 3">
-                        <blockquote>
-                            Nous sommes ravis d'avoir fait la connaissance de Maïlys. Une très belle
-                            personne et très professionnelle qui mérite d'être connue. 🙏🌸
-                        </blockquote>
-                        <cite>— Florence</cite>
-                        <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
-                    </div>
-                    
-                </div>
-                
-                <!-- Navigation dots (auto-generated by JS) -->
-                <div class="testimonials-nav" id="testimonials-nav"></div>
-                
-                <!-- Arrow buttons -->
-                <div class="testimonials-arrows" id="testimonials-arrows">
-                    <button type="button" id="prev-testimonial" aria-label="Témoignage précédent">
-                        <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
-                    </button>
-                    <button type="button" id="next-testimonial" aria-label="Témoignage suivant">
-                        <svg viewBox="0 0 24 24"><path d="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z"/></svg>
-                    </button>
-                </div>
+            <div class="controls" hidden>
+                <button class="circle" id="prev-testimonial" aria-label="Témoignage précédent"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-left"/></svg></button>
+                <span id="review-position"></span>
+                <button class="circle" id="next-testimonial" aria-label="Témoignage suivant"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-right"/></svg></button>
             </div>
         </div>
     </section>
 
-    <!-- Cabinet -->
-    <section class="cabinet" id="cabinet" aria-labelledby="cabinet-title">
-        <div class="container">
-            <div class="cabinet-intro">
-                <h2 id="cabinet-title">Mon cabinet</h2>
-            </div>
-            
-            <div class="cabinet-gallery">
+    <section class="band wash" id="cabinet" aria-labelledby="cabinet-title">
+        <div class="wrap">
+            <h2 id="cabinet-title">Mon cabinet à Saint-Avé</h2>
+            <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=18+rue+de+Plaisance+56890+Saint-Avé+France" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-pin"/></svg>18 rue de Plaisance, 56890 Saint-Avé <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-right"/></svg>
+            </a>
+            <div class="gallery">
                 <picture>
                     <source srcset="images/cabinet-1.webp" type="image/webp">
-                    <img src="images/cabinet-1.jpg" alt="Cabinet de kinésiologie Maïlys Le Guilloux à Saint-Avé" width="800" height="600" loading="lazy" onerror="this.style.display='none'">
+                    <img src="images/cabinet-1.jpg" alt="Cabinet de kinésiologie Maïlys Le Guilloux à Saint-Avé" width="800" height="600" loading="lazy">
                 </picture>
                 <picture>
                     <source srcset="images/cabinet-2.webp" type="image/webp">
-                    <img src="images/cabinet-2.jpg" alt="Espace de soin chaleureux au 18 rue de Plaisance, Saint-Avé" width="600" height="800" loading="lazy" onerror="this.style.display='none'">
+                    <img src="images/cabinet-2.jpg" alt="Espace de soin chaleureux au 18 rue de Plaisance, Saint-Avé" width="600" height="800" loading="lazy">
                 </picture>
                 <picture>
                     <source srcset="images/cabinet-3.webp" type="image/webp">
-                    <img src="images/cabinet-3.jpg" alt="Ambiance apaisante du cabinet de guérisseuse à Saint-Avé" width="600" height="800" loading="lazy" onerror="this.style.display='none'">
+                    <img src="images/cabinet-3.jpg" alt="Ambiance apaisante du cabinet de guérisseuse à Saint-Avé" width="600" height="800" loading="lazy">
                 </picture>
                 <picture>
                     <source srcset="images/cabinet-4.webp" type="image/webp">
-                    <img src="images/cabinet-4.jpg" alt="Détail du cabinet de kinésiologie et bien-être Morbihan" width="769" height="800" loading="lazy" onerror="this.style.display='none'">
+                    <img src="images/cabinet-4.jpg" alt="Détail du cabinet de kinésiologie et bien-être Morbihan" width="769" height="800" loading="lazy">
                 </picture>
             </div>
         </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="faq" id="faq" aria-labelledby="faq-title">
-        <div class="container">
-            <div class="section-header">
-                <h2 id="faq-title">Questions fréquentes</h2>
-            </div>
-
-            <div class="faq-list">
-                <div class="faq-item">
-                    <button class="faq-question" id="faq-q-1" type="button" aria-expanded="false" aria-controls="faq-answer-1">Qu'est-ce que la kinésiologie ?</button>
-                    <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-q-1">
-                        <p>La kinésiologie est une technique de rééquilibrage psycho-corporelle qui permet de repérer les blocages internes et de les libérer grâce aux tests musculaires et aux appositions des mains. Elle s'adresse aussi bien aux adultes qu'aux enfants et bébés.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question" id="faq-q-2" type="button" aria-expanded="false" aria-controls="faq-answer-2">Combien de temps dure une séance ?</button>
-                    <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-q-2">
-                        <p>Une séance de kinésiologie dure environ une heure. La durée peut varier légèrement en fonction des besoins de chaque personne.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question" id="faq-q-3" type="button" aria-expanded="false" aria-controls="faq-answer-3">Quel est le tarif d'une séance ?</button>
-                    <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-q-3">
-                        <p>Le tarif est de 50 € la séance, que ce soit pour les humains ou les animaux. Un supplément peut s'appliquer en cas de déplacement à domicile.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question" id="faq-q-4" type="button" aria-expanded="false" aria-controls="faq-answer-4">Proposez-vous des séances à domicile ?</button>
-                    <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-q-4">
-                        <p>Oui, je me déplace à domicile autour de Vannes et Saint-Avé. Les séances peuvent aussi avoir lieu à mon cabinet situé au 18 rue de Plaisance à Saint-Avé.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question" id="faq-q-5" type="button" aria-expanded="false" aria-controls="faq-answer-5">Qu'est-ce que la communication animale ?</button>
-                    <div class="faq-answer" id="faq-answer-5" role="region" aria-labelledby="faq-q-5">
-                        <p>La communication animale permet d'échanger avec vos compagnons à quatre pattes (chiens, chats, chevaux, etc.) et de leur offrir des séances de bien-être adaptées à leurs besoins.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question" id="faq-q-6" type="button" aria-expanded="false" aria-controls="faq-answer-6">Quels moyens de paiement acceptez-vous ?</button>
-                    <div class="faq-answer" id="faq-answer-6" role="region" aria-labelledby="faq-q-6">
-                        <p>J'accepte les paiements en espèces et par chèque.</p>
-                    </div>
-                </div>
-            </div>
+    <section class="band wrap split faq" id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Questions fréquentes</h2>
+        <div>
+            <!-- business-facts.test.js compares the FAQ text with FAQPage. -->
+            <details class="faq-item">
+                <summary class="faq-question">Qu'est-ce que la kinésiologie ?</summary>
+                <p class="faq-answer">La kinésiologie est une technique de rééquilibrage psycho-corporelle qui permet de repérer les blocages internes et de les libérer grâce aux tests musculaires et aux appositions des mains. Elle s'adresse aussi bien aux adultes qu'aux enfants et bébés.</p>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Combien de temps dure une séance ?</summary>
+                <p class="faq-answer">Une séance de kinésiologie dure environ une heure. La durée peut varier légèrement en fonction des besoins de chaque personne.</p>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Quel est le tarif d'une séance ?</summary>
+                <p class="faq-answer">Le tarif est de 50 € la séance, que ce soit pour les humains ou les animaux. Un supplément peut s'appliquer en cas de déplacement à domicile.</p>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Proposez-vous des séances à domicile ?</summary>
+                <p class="faq-answer">Oui, je me déplace à domicile autour de Vannes et Saint-Avé. Les séances peuvent aussi avoir lieu à mon cabinet situé au 18 rue de Plaisance à Saint-Avé.</p>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Qu'est-ce que la communication animale ?</summary>
+                <p class="faq-answer">La communication animale permet d'échanger avec vos compagnons à quatre pattes (chiens, chats, chevaux, etc.) et de leur offrir des séances de bien-être adaptées à leurs besoins.</p>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Quels moyens de paiement acceptez-vous ?</summary>
+                <p class="faq-answer">J'accepte les paiements en espèces et par chèque.</p>
+            </details>
         </div>
     </section>
 
-    <!-- Contact -->
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-        <div class="container">
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <h2 id="contact-title">Contactez-moi</h2>
-                    
-                    <div class="contact-item">
-                        <span>Email</span>
-                        <a href="mailto:contact@mailysleguilloux.bzh">contact@mailysleguilloux.bzh</a>
-                    </div>
-                    
-                    <div class="contact-item">
-                        <span>Téléphone</span>
-                        <a href="tel:+33650912604">06 50 91 26 04</a>
-                    </div>
-                    
-                    <div class="contact-item">
-                        <span>Adresse du cabinet</span>
-                        <address>
-                            18 rue de Plaisance<br>
-                            56890 Saint-Avé, France
-                        </address>
-                    </div>
-                    
-                    <div class="contact-social">
-                        <a href="https://www.instagram.com/mailys_le_guilloux/" target="_blank" rel="noopener noreferrer">
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                            Suivez-moi sur Instagram
+    <section id="contact" class="band wash" aria-labelledby="contact-title">
+        <div class="wrap split">
+            <div>
+                <h2 id="contact-title">Prendre rendez-vous</h2>
+                <p>Appelez-moi ou laissez-moi un message pour convenir d’une séance.</p>
+                <div class="contacts">
+                    <a href="tel:+33650912604"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-phone"/></svg>06 50 91 26 04</a>
+                    <a href="mailto:contact@mailysleguilloux.bzh"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-mail"/></svg>contact@mailysleguilloux.bzh</a>
+                    <address>
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=18+rue+de+Plaisance+56890+Saint-Avé+France" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-pin"/></svg>
+                            <span>18 rue de Plaisance<br> 56890 Saint-Avé, France</span>
                         </a>
-                    </div>
-                </div>
-                
-                <div class="contact-form">
-                    <form id="contact-form" aria-label="Formulaire de contact" novalidate>
-                        <div class="form-group">
-                            <label for="name">Nom</label>
-                            <input type="text" id="name" name="name" required autocomplete="name">
-                        </div>
-                        <div class="form-group">
-                            <label for="email">E-mail</label>
-                            <input type="email" id="email" name="email" required autocomplete="email">
-                        </div>
-                        <div class="form-group">
-                            <label for="subject">Objet</label>
-                            <input type="text" id="subject" name="subject">
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" required></textarea>
-                        </div>
-                        <div class="cf-turnstile" data-sitekey="0x4AAAAAADmBDOu197Hn-o4J" data-theme="light" data-language="fr"></div>
-                        <button type="submit" class="btn-submit">Envoyer</button>
-                        <div id="form-feedback" class="form-feedback" role="alert" aria-live="polite"></div>
-                    </form>
+                    </address>
                 </div>
             </div>
+            <form id="contact-form" method="post" action="/contact" aria-label="Formulaire de contact" novalidate>
+                <label class="short">Nom<input id="name" name="name" required autocomplete="name"></label>
+                <label class="short">E-mail<input type="email" id="email" name="email" required autocomplete="email"></label>
+                <label>Objet (facultatif)<input id="subject" name="subject"></label>
+                <label>Message<textarea id="message" name="message" required rows="4"></textarea></label>
+                <div class="cf-turnstile" data-sitekey="0x4AAAAAADmBDOu197Hn-o4J" data-size="flexible" data-theme="light" data-language="fr"></div>
+                <button type="submit" class="btn" disabled>Envoyer le message</button>
+                <noscript>Activez JavaScript pour envoyer le formulaire ou contactez-moi directement par e-mail ou téléphone.</noscript>
+                <div id="form-feedback" role="status"></div>
+            </form>
         </div>
     </section>
 </main>
 
-<!-- Footer -->
-<footer role="contentinfo">
-    <div class="container">
-        <p>© 2026 Maïlys Le Guilloux · Guérisseuse et Kinésiologue à <span>Saint-Avé</span> et <span>Vannes</span> · <span>Morbihan (56)</span></p>
-        <p>Kinésiologie · EFT · Communication animale · Fleurs de Bach</p>
-        <p><a href="tel:+33650912604">06 50 91 26 04</a> · <a href="mailto:contact@mailysleguilloux.bzh">contact@mailysleguilloux.bzh</a></p>
+<footer class="wash">
+    <div class="wrap">
+        <a href="#accueil">© 2026 Maïlys Le Guilloux, Saint-Avé, Morbihan</a>
+        <a href="https://www.instagram.com/mailys_le_guilloux/" target="_blank" rel="noopener noreferrer">Instagram</a>
     </div>
 </footer>
 
@@ -470,7 +741,7 @@
         {
             "@type": "ListItem",
             "position": 2,
-            "name": "Prestations",
+            "name": "Les séances",
             "item": "https://mailysleguilloux.bzh/#prestations"
         },
         {
@@ -659,7 +930,7 @@
     ],
     "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Prestations",
+        "name": "Les séances",
         "itemListElement": [
             {
                 "@type": "Offer",
@@ -761,13 +1032,92 @@
 }
 </script>
 
-<!-- JavaScript -->
-<script>const menuToggle=document.querySelector(".menu-toggle"),navLinks=document.querySelector(".nav-links");menuToggle.addEventListener("click",()=>{const e=navLinks.classList.toggle("active");menuToggle.setAttribute("aria-expanded",e)}),navLinks.querySelectorAll("a").forEach(e=>{e.addEventListener("click",()=>{navLinks.classList.remove("active"),menuToggle.setAttribute("aria-expanded","false")})}),document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){e.preventDefault();const t=document.querySelector(this.getAttribute("href"));t&&t.scrollIntoView({behavior:"smooth",block:"start"})})}),function(){const e=document.getElementById("testimonials-track"),t=document.getElementById("testimonials-nav"),n=document.getElementById("testimonials-arrows");let s,a=0;!function(){const l=e.querySelectorAll(".testimonial-slide"),o=l.length;if(a=0,t.innerHTML="",o<=1)return t.style.display="none",void(n.style.display="none");function c(n){a=n,e.style.transform=`translateX(-${100*a}%)`,t.querySelectorAll("button").forEach((e,t)=>{e.classList.toggle("active",t===a),e.setAttribute("aria-current",t===a?"true":"false")})}function i(){c((a+1)%o)}function r(){c((a-1+o)%o)}function u(){s=setInterval(i,5e3)}function d(){clearInterval(s),u()}n.style.display="flex",l.forEach((e,n)=>{const s=document.createElement("button");s.type="button",s.setAttribute("aria-label",`Témoignage ${n+1}`),0===n&&s.classList.add("active"),s.addEventListener("click",()=>c(n)),t.appendChild(s)}),document.getElementById("next-testimonial").onclick=()=>{i(),d()},document.getElementById("prev-testimonial").onclick=()=>{r(),d()},u(),e.addEventListener("mouseenter",()=>clearInterval(s)),e.addEventListener("mouseleave",u);let m=0;e.addEventListener("touchstart",e=>{m=e.changedTouches[0].screenX},{passive:!0}),e.addEventListener("touchend",e=>{const t=e.changedTouches[0].screenX;m-t>50?(i(),d()):t-m>50&&(r(),d())},{passive:!0})}()}();</script>
+<script>
+    const menu = document.querySelector(".menu");
+    const navigation = document.querySelector("#navigation");
+    function setMenu(open) {
+        menu.setAttribute("aria-expanded", String(open));
+        menu.querySelector("use").setAttribute("href", open ? "#icon-close" : "#icon-menu");
+    }
+    menu.addEventListener("click", () => setMenu(menu.getAttribute("aria-expanded") !== "true"));
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
+            setMenu(false);
+            menu.focus();
+        }
+    });
+    document.addEventListener("click", event => {
+        if (menu.getAttribute("aria-expanded") === "true" && !menu.contains(event.target)) setMenu(false);
+    });
+    document.addEventListener("focusin", event => {
+        if (!menu.contains(event.target) && !navigation.contains(event.target)) setMenu(false);
+    });
 
+    const reviews = document.querySelector("#avis");
+    const slides = reviews.querySelectorAll(".testimonial-slide");
+    const controls = document.querySelector(".controls");
+    let current = 0;
+    function showReview(index) {
+        current = (index + slides.length) % slides.length;
+        slides.forEach((slide, i) => { slide.hidden = i !== current; });
+        document.querySelector("#review-position").textContent = (current + 1) + " / " + slides.length;
+    }
+    showReview(0);
+    reviews.classList.add("carousel");
+    controls.hidden = slides.length < 2;
+    document.querySelector("#prev-testimonial").addEventListener("click", () => showReview(current - 1));
+    document.querySelector("#next-testimonial").addEventListener("click", () => showReview(current + 1));
+
+    const form = document.querySelector("#contact-form");
+    const submit = form.querySelector("button");
+    const feedback = document.querySelector("#form-feedback");
+    function showFeedback(message, ok = false) {
+        feedback.classList.toggle("error", !ok);
+        feedback.textContent = message;
+        feedback.scrollIntoView({ block: "nearest" });
+    }
+    form.addEventListener("submit", async event => {
+        event.preventDefault();
+        if (submit.disabled) return;
+        const data = new FormData(form);
+        const name = data.get("name").trim();
+        const email = data.get("email").trim();
+        const subject = data.get("subject").trim();
+        const message = data.get("message").trim();
+        if (!name || !email || !message) {
+            showFeedback("Veuillez remplir les champs obligatoires (nom, e-mail, message).");
+            return;
+        }
+        submit.disabled = true;
+        submit.textContent = "Envoi en cours…";
+        feedback.textContent = "";
+        try {
+            const response = await fetch(form.action, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    name, email, subject, message,
+                    "cf-turnstile-response": data.get("cf-turnstile-response") || ""
+                })
+            });
+            const result = await response.json();
+            if (result.ok) {
+                showFeedback("Votre message a bien été envoyé. Je vous répondrai dans les plus brefs délais.", true);
+                form.reset();
+            } else {
+                showFeedback(result.message || "Une erreur est survenue. Veuillez réessayer ou me contacter par e-mail directement.");
+            }
+        } catch {
+            showFeedback("Impossible d'envoyer le message. Veuillez réessayer ou me contacter par e-mail directement.");
+        } finally {
+            submit.disabled = false;
+            submit.textContent = "Envoyer le message";
+            window.turnstile?.reset();
+        }
+    });
+    submit.disabled = false;
+</script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-<script>!function(){var e=document.getElementById("contact-form"),t=document.getElementById("form-feedback"),n=e?e.querySelector('button[type="submit"]'):null;function r(e,n){t.className="form-feedback "+e,t.textContent=n,t.style.display="block"}e&&e.addEventListener("submit",function(s){s.preventDefault();var o=e.querySelector("#name").value.trim(),a=e.querySelector("#email").value.trim(),l=e.querySelector("#subject").value.trim(),i=e.querySelector("#message").value.trim();o&&a&&i?(n.disabled=!0,n.textContent="Envoi en cours…",t.style.display="none",t.className="form-feedback",fetch("/contact",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:o,email:a,subject:l,message:i,"cf-turnstile-response":(e.querySelector('[name="cf-turnstile-response"]')||{}).value||""})}).then(function(e){return e.json()}).then(function(t){t.ok?(r("success","Votre message a bien été envoyé. Je vous répondrai dans les plus brefs délais."),e.reset()):r("error",t.message||"Une erreur est survenue. Veuillez réessayer ou me contacter par e-mail directement.")}).catch(function(){r("error","Impossible d'envoyer le message. Veuillez réessayer ou me contacter par e-mail directement.")}).finally(function(){n.disabled=!1,n.textContent="Envoyer",window.turnstile&&turnstile.reset()})):r("error","Veuillez remplir les champs obligatoires (nom, e-mail, message).")})}();</script>
-
-<script>document.querySelectorAll(".faq-question").forEach(function(e){e.addEventListener("click",function(){var t=e.closest(".faq-item"),n=t.classList.contains("open");t.classList.toggle("open"),e.setAttribute("aria-expanded",!n)})});</script>
 
 <!-- Cloudflare Web Analytics (beacon token is public; CSP pre-allows static.cloudflareinsights.com + cloudflareinsights.com) -->
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6753dc9244194e6ebf7d273f6f4fe469"}'></script>

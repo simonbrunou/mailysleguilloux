@@ -127,7 +127,8 @@ test("the homepage gets a short cache and preload Links, whichever URL serves it
     expect([path, res.status]).toEqual([path, 200]);
     expect([path, res.headers.get("cache-control")]).toEqual([path, "public, max-age=3600, must-revalidate"]);
     expect(res.headers.get("link")).toContain("</images/mailys.webp>; rel=preload; as=image");
-    expect(res.headers.get("link")).toContain("Cormorant+Garamond");
+    expect(res.headers.get("link")).toContain("family=DM+Sans");
+    expect(res.headers.get("link")).toContain("family=Newsreader");
   }
 });
 

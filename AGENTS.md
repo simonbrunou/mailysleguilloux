@@ -34,7 +34,7 @@ file actually served.
   `TURNSTILE_SECRET_KEY` is unset and enforces when it's set; an unset `RESEND_API_KEY` makes
   every submission a 503. Real client IP comes from `cf-connecting-ip`.
 - **CSP** (`Content-Security-Policy` in the `SECURITY` headers): `unsafe-inline` covers the
-  inline `<style>/<script>/onerror` in `index.html`. A test in `server.test.js` reads
+  inline `<style>/<script>` in `index.html`. A test in `server.test.js` reads
   `index.html` and fails when the CSP blocks an origin it loads. Origins a third-party script
   loads in turn (Google Fonts files, the Turnstile iframe, beacon reports) are listed in that
   test's `FOLLOW_ON_LOADS`; add an entry when a new script loads more.

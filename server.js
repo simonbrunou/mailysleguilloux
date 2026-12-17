@@ -11,8 +11,8 @@ const SITE_DIR = join(import.meta.dir, "site");
 
 const IMMUTABLE = new Set(["css","js","woff","woff2","webp","jpg","jpeg","png","svg","ico","avif"]);
 
-// 'unsafe-inline' is required by the static page's inline <style>, inline <script>,
-// and inline event handlers (onerror on <img>). External origins are limited to
+// 'unsafe-inline' is required by the static page's inline <style> and <script>.
+// External origins are limited to
 // Google Fonts, the Cloudflare Insights beacon (its script in script-src, its
 // reports in connect-src), and Cloudflare Turnstile (challenges.cloudflare.com) for
 // the contact-form anti-bot widget (its api.js in script-src, its widget iframe in
@@ -42,7 +42,7 @@ const SECURITY = {
 // Sent with index.html whichever URL served it: "/", "/index.html" or "/index".
 const HOME_LINK =
   "</images/mailys.webp>; rel=preload; as=image; type=image/webp, " +
-  "<https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Raleway:wght@300;400;500&display=swap>; rel=preload; as=style";
+  "<https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,60,400;0,60,500;1,60,400&display=swap>; rel=preload; as=style";
 
 // Cache-Control (and the homepage's preload Link) for a file served from site/,
 // named by its path inside site/.
